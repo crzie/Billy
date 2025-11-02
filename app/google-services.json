@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "677849606590",
+    "firebase_url": "https://billy-cegv-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "billy-cegv",
+    "storage_bucket": "billy-cegv.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677849606590:android:ff08838cc463f5063eb1ef",
+        "android_client_info": {
+          "package_name": "edu.bluejack24_1.billy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS3wS1O2uLKy_TwShdiy1mr5pOsWE-rDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

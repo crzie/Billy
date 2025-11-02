@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_home"
+        android:icon="@drawable/icon_house"
+        android:title="@string/home_title"/>
+    <item
+        android:id="@+id/menu_subscriptions"
+        android:icon="@drawable/icon_subscriptions"
+        android:title="@string/view_title"/>
+    <item
+        android:title=""
+        android:enabled="false"/>
+    <item
+        android:id="@+id/menu_friends"
+        android:icon="@drawable/icon_friends"
+        android:title="@string/friend_title"/>
+    <item
+        android:id="@+id/menu_profile"
+        android:icon="@drawable/icon_profile2"
+        android:title="@string/profile_title"/>
+</menu>

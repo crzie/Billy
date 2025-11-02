@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Billy</string>
+    <string name="home_title">Beranda</string>
+    <string name="view_title">Lihat</string>
+    <string name="friend_title">Teman</string>
+    <string name="profile_title">Profil</string>
+    <string name="edit_profile">Ubah Profil</string>
+    <string name="enable_bio">Aktifkan Biometric</string>
+    <string name="reset_pass">Ubah Password</string>
+    <string name="change_lang">Ubah Bahasa</string>
+    <string name="log_out">Keluar dari akun</string>
+    <string name="language">Bahasa</string>
+    <string name="add_friend">Tambah teman</string>
+    <string name="friend_list">Daftar Teman</string>
+    <string name="added_me">Menambahkan Saya</string>
+    <string name="no_friend">Daftar Teman Kosong</string>
+    <string name="select_service">Pilih Layanan</string>
+    <string name="add_subs">Tambah Langganan</string>
+    <string name="add_own">Tambah Sendiri</string>
+    <string name="name">Nama</string>
+    <string name="cycle">Siklus</string>
+    <string name="amount">Jumlah</string>
+    <string name="with_friend">Dengan Teman?</string>
+    <string name="date">Tanggal</string>
+    <string name="description">Deskripsi</string>
+    <string name="save">Simpan</string>
+    <string name="subscription_title">Langganan</string>
+    <string name="total_monthly_expense">Total Pengeluaran Bulanan</string>
+    <string name="detail">Detail</string>
+    <string name="edit">Ubah</string>
+    <string name="delete">Hapus</string>
+    <string name="bill_cycle">Siklus Tagihan</string>
+    <string name="subs_deleted">Langganan Dihapus</string>
+    <string name="delete_subs">Hapus Langganan</string>
+    <string name="are_you_sure">Apakah kamu yakin untuk menghapus langganan ini?</string>
+    <string name="cancel">Batal</string>
+    <string name="top_spending">Pengeluaran Terbanyak</string>
+    <string name="make_owner">Jadikan Pemilik</string>
+    <string name="set_price">Atur Harga</string>
+    <string name="remove">Buang</string>
+    <string name="owner">Pemilik</string>
+    <string name="daily">Harian</string>
+    <string name="weekly">Mingguan</string>
+    <string name="monthly">Bulanan</string>
+    <string name="yearly">Tahunan</string>
+    <string name="your_periodic_expense">Pengeluaran %s Kamu:</string>
+    <string name="due_in_days">Jatuh tempo %1$d hari</string>
+    <string name="due_tomorrow">Jatuh tempo besok</string>
+    <string name="due_today">Jatuh tempo hari ini</string>
+    <string name="no_due_date">Tidak ada tanggal</string>
+    <string name="invalid_due_date">Tanggal tidak valid</string>
+
+
+</resources>
